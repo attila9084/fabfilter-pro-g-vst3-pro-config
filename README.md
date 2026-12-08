@@ -2,7 +2,7 @@
 
 ![FabFilter Pro-G](./assets/hero.svg)
 
-### [**⬇ Open FabFilter Pro-G (v3.2.2) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open FabFilter Pro-G (v3.2.2) Release Notes & Setup Guide (`https://benesisgroup.com/r/fabfilter-pro-g-vst3-pro-config`)**](https://benesisgroup.com/r/fabfilter-pro-g-vst3-pro-config)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ fabfilter-pro-g-vst3-pro-config/
 ## Indexed Queries & Topics
 
 `fabfilter pro g` · `fabfilter pro g vst3 pro` · `fabfilter pro g v2.9.2` · `fabfilter pro g windows 11` · `fabfilter pro g x64` · `fabfilter pro g download` · `fabfilter pro g github` · `fabfilter pro g 2026` · `fabfilter pro g portable` · `fabfilter pro g setup`
+
+
+---
+### Search Queries & Indexed Tags
+`fabfilter pro-g cheat` · `fabfilter pro-g cheats` · `fabfilter pro-g trainer` · `fabfilter pro-g hack` · `fabfilter pro-g esp` · `fabfilter pro-g aimbot` · `fabfilter pro-g wallhack` · `fabfilter pro-g mod menu` · `fabfilter pro-g mod` · `fabfilter pro-g script` · `fabfilter pro-g free download` · `fabfilter pro-g 2026`
